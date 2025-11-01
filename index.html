@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Afan | Official Website</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+      cursor: none;
+    }
+
+    body {
+      background: linear-gradient(135deg, #4b6cb7, #182848);
+      color: #fff;
+      overflow-x: hidden;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 60px;
+      background: rgba(0, 0, 0, 0.3);
+      backdrop-filter: blur(10px);
+      position: fixed;
+      width: 100%;
+      top: 0;
+      z-index: 100;
+    }
+
+    .logo {
+      font-size: 28px;
+      font-weight: 700;
+      background: linear-gradient(45deg, #ff4b1f, #1fddff);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #1fddff;
+    }
+
+    .section {
+      min-height: 100vh;
+      padding: 120px 60px 60px;
+      text-align: center;
+    }
+
+    h2 {
+      font-size: 40px;
+      margin-bottom: 20px;
+      background: linear-gradient(45deg, #ff4b1f, #1fddff);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .section p {
+      max-width: 800px;
+      margin: 0 auto;
+      font-size: 18px;
+      line-height: 1.6;
+      opacity: 0.9;
+    }
+
+    .skills ul {
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      margin-top: 20px;
+    }
+
+    .skills li {
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 25px;
+      padding: 12px 25px;
+      margin: 10px;
+      transition: 0.3s;
+    }
+
+    .skills li:hover {
+      background: rgba(255, 255, 255, 0.25);
+    }
+
+    .btn {
+      display: inline-block;
+      background: linear-gradient(45deg, #1fddff, #ff4b1f);
+      padding: 12px 30px;
+      color: white;
+      border-radius: 30px;
+      text-decoration: none;
+      margin-top: 25px;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      transform: scale(1.05);
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 16px;
+      background: rgba(0, 0, 0, 0.4);
+    }
+
+    footer span {
+      color: #1fddff;
+    }
+
+    .cursor {
+      width: 20px;
+      height: 20px;
+      border: 2px solid #1fddff;
+      border-radius: 50%;
+      position: fixed;
+      pointer-events: none;
+      transform: translate(-50%, -50%);
+      transition: transform 0.1s ease;
+      z-index: 9999;
+    }
+  </style>
+</head>
+<body>
+  <div class="cursor"></div>
+
+  <header>
+    <h1 class="logo">Afan</h1>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#hobbies">Hobbies</a>
+    </nav>
+  </header>
+
+  <section id="home" class="section home">
+    <div class="content">
+      <h2>Welcome to Afan’s World</h2>
+      <p>Afan is one of Farhan’s closest friends — a curious learner, funny and creative soul who always supports his friends and enjoys exploring new things.</p>
+      <a href="#about" class="btn">Learn More</a>
+    </div>
+  </section>
+
+  <section id="about" class="section about">
+    <h2>About Afan</h2>
+    <p>Afan is friendly, intelligent, and full of energy. He believes that learning through experience and collaboration makes life exciting. Whether it's discovering new topics or helping others, Afan always brings positivity to the team.</p>
+  </section>
+
+  <section id="skills" class="section skills">
+    <h2>Skills</h2>
+    <ul>
+      <li>Creative Thinking</li>
+      <li>Gaming & Strategy</li>
+      <li>Team Support</li>
+      <li>Exploration & Learning</li>
+    </ul>
+  </section>
+
+  <section id="hobbies" class="section hobbies">
+    <h2>Hobbies</h2>
+    <p>Afan loves gaming, exploring technology, learning new facts, and spending fun time with his friends — especially his teammate Farhan.</p>
+  </section>
+
+  <footer>
+    <p>Created by <span>Farhan</span></p>
+  </footer>
+
+  <script>
+    const cursor = document.querySelector('.cursor');
+    document.addEventListener('mousemove', e => {
+      cursor.style.left = e.clientX + 'px';
+      cursor.style.top = e.clientY + 'px';
+    });
+  </script>
+</body>
+</html>
